@@ -245,158 +245,6 @@
 				0 8px 20px rgba(34, 38, 45, 0.05);
 		}
 
-		.project-list {
-			position: relative;
-		}
-
-		.project-item {
-			position: relative;
-			display: grid;
-			grid-template-columns: 82px minmax(0, 1fr);
-			gap: 26px;
-			align-items: start;
-			padding: 36px 0;
-			color: inherit;
-			border-top: 1px solid var(--line);
-		}
-
-		.project-item:last-child {
-			border-bottom: 1px solid var(--line);
-		}
-
-		.project-item::before {
-			content: "";
-			position: absolute;
-			inset: 10px -18px;
-			z-index: -1;
-			border-radius: 28px;
-			background:
-				linear-gradient(
-					135deg,
-					rgba(255, 255, 255, 0.32),
-					rgba(255, 255, 255, 0.10)
-				);
-			border: 1px solid rgba(255, 255, 255, 0.28);
-			backdrop-filter: blur(12px);
-			-webkit-backdrop-filter: blur(12px);
-			box-shadow:
-				0 18px 44px rgba(34, 38, 45, 0.06),
-				inset 0 1px 0 rgba(255, 255, 255, 0.34);
-			opacity: 0.72;
-			transition:
-				opacity 0.28s ease,
-				transform 0.28s ease;
-		}
-
-		.project-item:hover::before {
-			opacity: 1;
-			transform: scale(1.01);
-		}
-
-		.project-number {
-			color: rgba(83, 98, 125, 0.44);
-			font-size: 32px;
-			line-height: 1;
-			font-weight: 900;
-			letter-spacing: -0.06em;
-		}
-
-		.project-type {
-			margin-bottom: 12px;
-			color: var(--primary-dark);
-			font-size: 11px;
-			font-weight: 900;
-			letter-spacing: 0.14em;
-			text-transform: uppercase;
-		}
-
-		.project-main h2 {
-            max-width: 740px;
-            margin-bottom: 18px;
-            font-family: 'Fraunces', Georgia, serif;
-            font-size: clamp(24px, 2.8vw, 34px);
-            line-height: 1.08;
-            font-weight: 600;
-            letter-spacing: -0.035em;
-            color: #30382f;
-            text-shadow:
-                0 1px 0 rgba(255, 255, 255, 0.48),
-                0 14px 34px rgba(54, 64, 55, 0.08);
-        }
-
-		.case-grid {
-			display: grid;
-			grid-template-columns: repeat(3, minmax(0, 1fr));
-			gap: 18px;
-			margin-top: 10px;
-		}
-
-		.case-block h3 {
-			margin-bottom: 8px;
-			color: #3f4858;
-			font-size: 12px;
-			font-weight: 900;
-			letter-spacing: 0.11em;
-			text-transform: uppercase;
-		}
-
-		.case-block p {
-			color: var(--subtext);
-			font-size: 13.5px;
-			font-weight: 720;
-			line-height: 1.68;
-			letter-spacing: -0.004em;
-		}
-
-		.workflow-line {
-			display: flex;
-			flex-wrap: wrap;
-			gap: 8px;
-			margin-top: 18px;
-		}
-
-		.workflow-line span {
-			display: inline-flex;
-			align-items: center;
-			padding: 7px 11px;
-			border-radius: 999px;
-			color: #445066;
-			background: rgba(255, 255, 255, 0.34);
-			border: 1px solid rgba(255, 255, 255, 0.46);
-			font-size: 11px;
-			font-weight: 900;
-			backdrop-filter: blur(10px);
-			-webkit-backdrop-filter: blur(10px);
-		}
-
-		.workflow-line span:not(:last-child)::after {
-			content: "→";
-			margin-left: 8px;
-			color: rgba(83, 98, 125, 0.54);
-		}
-
-		.tags {
-			display: flex;
-			flex-wrap: wrap;
-			gap: 8px;
-			margin-top: 20px;
-		}
-
-		.tags span {
-			display: inline-flex;
-			align-items: center;
-			padding: 6px 10px;
-			border-radius: 999px;
-			color: #515b6d;
-			background: rgba(255, 255, 255, 0.30);
-			border: 1px solid rgba(255, 255, 255, 0.42);
-			font-size: 11px;
-			font-weight: 900;
-			letter-spacing: -0.005em;
-			backdrop-filter: blur(10px);
-			-webkit-backdrop-filter: blur(10px);
-		}
-
 		.projects-board {
 			display: grid;
 			grid-template-columns: minmax(320px, 0.85fr) minmax(0, 1.35fr);
@@ -599,129 +447,6 @@
 			text-align: center;
 		}
 
-		@media (max-width: 920px) {
-			.projects-board {
-				grid-template-columns: 1fr;
-				gap: 24px;
-			}
-
-			.project-menu,
-			.project-detail-panel {
-				position: static;
-				max-height: none;
-			}
-
-			.project-menu {
-				gap: 12px;
-			}
-
-			.project-summary {
-				padding: 18px;
-			}
-		}
-
-		@media (max-width: 560px) {
-			.project-summary {
-				grid-template-columns: 1fr;
-				gap: 10px;
-			}
-
-			.summary-number {
-				font-size: 24px;
-			}
-
-			.summary-content h2 {
-				font-size: 20px;
-			}
-
-			.project-detail-panel {
-				padding: 18px;
-				border-radius: 26px;
-			}
-
-			.detail-panel-title {
-				font-size: clamp(26px, 10vw, 38px);
-			}
-		}
-        .project-detail {
-            margin-top: 24px;
-            border-top: 1px solid rgba(111, 127, 159, 0.18);
-            padding-top: 18px;
-        }
-
-        .project-detail summary {
-			display: inline-flex;
-			align-items: center;
-			gap: 10px;
-			cursor: pointer;
-			list-style: none;
-			width: fit-content;
-			padding: 10px 16px 10px 12px;
-			border-radius: 999px;
-			color: #ffffff;
-			background:
-				linear-gradient(
-					135deg,
-					rgba(124, 141, 181, 0.95),
-					rgba(102, 119, 155, 0.95)
-				);
-			border: 1px solid rgba(255, 255, 255, 0.62);
-			box-shadow:
-				0 12px 28px rgba(102, 119, 155, 0.24),
-				inset 0 1px 0 rgba(255, 255, 255, 0.32);
-			backdrop-filter: blur(12px);
-			-webkit-backdrop-filter: blur(12px);
-			font-size: 12px;
-			font-weight: 900;
-			letter-spacing: 0.08em;
-			text-transform: uppercase;
-			user-select: none;
-			transition:
-				transform 0.25s ease,
-				box-shadow 0.25s ease,
-				filter 0.25s ease;
-		}
-
-		.project-detail summary:hover {
-			transform: translateY(-2px);
-			filter: brightness(1.04);
-			box-shadow:
-				0 16px 34px rgba(102, 119, 155, 0.30),
-				inset 0 1px 0 rgba(255, 255, 255, 0.36);
-		}
-
-        .project-detail summary::-webkit-details-marker {
-            display: none;
-        }
-
-        .detail-icon {
-			width: 26px;
-			height: 26px;
-			display: inline-flex;
-			align-items: center;
-			justify-content: center;
-			border-radius: 50%;
-			color: #66779b;
-			background: rgba(255, 255, 255, 0.92);
-			border: 1px solid rgba(255, 255, 255, 0.72);
-			box-shadow:
-				0 6px 14px rgba(34, 38, 45, 0.08),
-				inset 0 1px 0 rgba(255, 255, 255, 0.70);
-			transition:
-				transform 0.25s ease,
-				background 0.25s ease;
-		}
-
-        .project-detail[open] .detail-icon {
-            transform: rotate(45deg);
-            background: rgba(255, 255, 255, 0.62);
-        }
-        .compact-detail {
-            margin-top: 22px;
-            display: grid;
-            gap: 18px;
-        }
-
         .project-flow-image {
             margin: 0;
             padding: 16px;
@@ -758,232 +483,6 @@
             text-align: center;
         }
 
-		.project-detail:not([open]) summary {
-			animation: flowPulse 2.2s ease-in-out infinite;
-		}
-
-		@keyframes flowPulse {
-			0% {
-				box-shadow:
-					0 12px 28px rgba(102, 119, 155, 0.22),
-					0 0 0 0 rgba(124, 141, 181, 0.22),
-					inset 0 1px 0 rgba(255, 255, 255, 0.32);
-			}
-
-			70% {
-				box-shadow:
-					0 16px 34px rgba(102, 119, 155, 0.28),
-					0 0 0 8px rgba(124, 141, 181, 0),
-					inset 0 1px 0 rgba(255, 255, 255, 0.36);
-			}
-
-			100% {
-				box-shadow:
-					0 12px 28px rgba(102, 119, 155, 0.22),
-					0 0 0 0 rgba(124, 141, 181, 0),
-					inset 0 1px 0 rgba(255, 255, 255, 0.32);
-			}
-		}
-
-        .compact-description {
-            max-width: 860px;
-            color: var(--subtext);
-            font-size: 14px;
-            font-weight: 720;
-            line-height: 1.75;
-        }
-        .detail-content {
-            margin-top: 22px;
-            display: grid;
-            gap: 26px;
-        }
-
-        .detail-section {
-            padding: 22px;
-            border-radius: 26px;
-            background:
-                linear-gradient(
-                    135deg,
-                    rgba(255, 255, 255, 0.34),
-                    rgba(255, 255, 255, 0.12)
-                );
-            border: 1px solid rgba(255, 255, 255, 0.36);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            box-shadow:
-                0 16px 38px rgba(34, 38, 45, 0.06),
-                inset 0 1px 0 rgba(255, 255, 255, 0.34);
-        }
-
-        .detail-section h3 {
-            margin-bottom: 12px;
-            font-family: 'Fraunces', Georgia, serif;
-            font-size: clamp(20px, 2.4vw, 30px);
-            line-height: 1.08;
-            font-weight: 600;
-            letter-spacing: -0.035em;
-            color: #30382f;
-        }
-
-        .detail-section p {
-            color: var(--subtext);
-            font-size: 13.8px;
-            font-weight: 720;
-            line-height: 1.75;
-        }
-
-        .flow-diagram {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: stretch;
-            gap: 12px;
-            margin-top: 18px;
-        }
-
-        .flow-node {
-            flex: 1 1 150px;
-            min-width: 150px;
-            padding: 15px 14px;
-            border-radius: 20px;
-            border: 1px solid transparent;
-            box-shadow:
-                0 10px 22px rgba(34, 38, 45, 0.05),
-                inset 0 1px 0 rgba(255, 255, 255, 0.34);
-        }
-
-        .flow-node small {
-            display: block;
-            margin-bottom: 7px;
-            font-size: 10px;
-            font-weight: 900;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            opacity: 0.78;
-        }
-
-        .flow-node strong {
-            display: block;
-            margin-bottom: 6px;
-            font-size: 14px;
-            font-weight: 900;
-            line-height: 1.2;
-        }
-
-        .flow-node span {
-            display: block;
-            font-size: 12.5px;
-            font-weight: 700;
-            line-height: 1.55;
-        }
-
-        .flow-arrow {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: rgba(83, 98, 125, 0.56);
-            font-size: 20px;
-            font-weight: 900;
-        }
-
-        .flow-blue {
-            background: #dff3fb;
-            border-color: #9ed7e6;
-            color: #2a6171;
-        }
-
-        .flow-pink {
-            background: #f9e5e7;
-            border-color: #e4b9bf;
-            color: #8d545a;
-        }
-
-        .flow-green {
-            background: #e5f2e8;
-            border-color: #b8d7bf;
-            color: #4c7555;
-        }
-
-        .flow-sand {
-            background: #f6efda;
-            border-color: #e0d1a2;
-            color: #7b6a3b;
-        }
-
-        .flow-purple {
-            background: #ece9fb;
-            border-color: #c8c0ee;
-            color: #625497;
-        }
-
-        .detail-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 14px;
-            margin-top: 18px;
-        }
-
-        .detail-note {
-            padding: 16px;
-            border-radius: 18px;
-            background: rgba(255, 255, 255, 0.34);
-            border: 1px solid rgba(255, 255, 255, 0.42);
-        }
-
-        .detail-note h4 {
-            margin-bottom: 8px;
-            color: #3f4858;
-            font-size: 13px;
-            font-weight: 900;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        .detail-note p {
-            font-size: 13px;
-            line-height: 1.68;
-        }
-
-        .detail-outcome {
-            margin-top: 18px;
-            padding: 18px 20px;
-            border-radius: 22px;
-            background:
-                linear-gradient(
-                    135deg,
-                    rgba(223, 243, 251, 0.78),
-                    rgba(229, 242, 232, 0.72)
-                );
-            border: 1px solid rgba(255, 255, 255, 0.52);
-        }
-
-        .detail-outcome h4 {
-            margin-bottom: 8px;
-            color: #35555d;
-            font-size: 15px;
-            font-weight: 900;
-        }
-
-        .detail-outcome ul {
-            padding-left: 18px;
-            color: #4d6158;
-            font-size: 13.5px;
-            font-weight: 750;
-            line-height: 1.75;
-        }
-
-        @media (max-width: 760px) {
-            .flow-diagram {
-                flex-direction: column;
-            }
-
-            .flow-arrow {
-                transform: rotate(90deg);
-            }
-
-            .detail-grid {
-                grid-template-columns: 1fr;
-            }
-        }
 		.footer-note {
 			display: flex;
 			justify-content: space-between;
@@ -1040,7 +539,21 @@
 		@media (max-width: 920px) {
 			.case-grid {
 				grid-template-columns: 1fr;
+				gap: 24px;
+			}
+
+			.project-menu,
+			.project-detail-panel{
+				position: static;
+				max-height: none;
+			}
+
+			.project-menu{
 				gap: 12px;
+			}
+
+			.project-summary{
+				padding: 18px;
 			}
 		}
 
@@ -1061,16 +574,6 @@
 				grid-template-columns: 1fr;
 				gap: 24px;
 				margin-bottom: 48px;
-			}
-
-			.project-item {
-				grid-template-columns: 58px minmax(0, 1fr);
-				gap: 16px;
-				padding: 32px 0;
-			}
-
-			.project-number {
-				font-size: 28px;
 			}
 
 			.footer-note {
@@ -1103,23 +606,26 @@
 				font-size: 13.5px;
 			}
 
-			.project-item {
+			.project-summary {
 				grid-template-columns: 1fr;
 				gap: 10px;
-				padding: 30px 0;
 			}
 
-			.project-item::before {
-				inset: 8px -10px;
-				border-radius: 22px;
+			.summary-number {
+				front-size: 24px;
 			}
 
-			.project-number {
-            color: rgba(96, 117, 101, 0.48);
-            font-size: 32px;
-            line-height: 1;
-            font-weight: 900;
-            letter-spacing: -0.06em;
+			.summary-content h2 {
+				front-size: 20px;
+			}
+
+			.project-detail-panel {
+				padding: 18px;
+				border-radius: 26px;
+			}
+
+			.detail-panel-title {
+            font-size: clamp(26px, 10vw, 38px);
         }
 		}
 
@@ -1134,7 +640,6 @@
 
 			.fade,
 			.nav-link,
-			.project-item::before,
 			.footer-link {
 				transition: none;
 			}
@@ -1161,20 +666,20 @@
 		<header class="hero fade">
 			<div>
 				<div class="eyebrow">Projects</div>
-				<h1>Case studies in workflow thinking and operational clarity.</h1>
+				<h1>Hands-on projects i owned from design to production delivery.</h1>
 			</div>
 
 			<div>
 				<p class="hero-copy">
-					These projects are not meant to repeat my resume. They show how I frame problems,
-					structure workflows, and think about systems that reduce manual effort, improve
-					reliability, or make technical work easier to understand.
+					Each projects below represents a real engineering solution I personally designed, built, 
+					and deliveried end-to-end-automating complex workflows, reducing manual effort, and driving 
+					measurable operational impact in production.
 				</p>
 
 				<div class="hero-meta">
-					<span class="meta-pill">Problem Framing</span>
-					<span class="meta-pill">Workflow Design</span>
-					<span class="meta-pill">Systems Thinking</span>
+					<span class="meta-pill">End-to-end Ownership</span>
+					<span class="meta-pill">Hands-On Engineering</span>
+					<span class="meta-pill">Production Delivery</span>
 				</div>
 			</div>
 		</header>
@@ -1204,7 +709,7 @@
 			<div class="summary-number">02</div>
 			<div class="summary-content">
 				<div class="summary-type">Case Study</div>
-				<h2>Diagnostic Log Collection & Secure Upload</h2>
+				<h2>Diagnostic Log Collection &amp; Secure Upload</h2>
 				<p>
 					End-to-end automation for diagnostic log generation, controlled transfer, and vendor upload.
 				</p>
@@ -1250,6 +755,21 @@
 			</div>
 		</button>
 
+		<buttom class="project-summary" type-"button" data-project="project05">
+			<div class="summary-number">05</div>
+			<div class="summary-content">
+				<div class="summary-type"> Cass Study </div>
+				<h2>AI-Enabled Demand Intake &amp; Chatbot </h2>
+				<p>
+					Conversational knowledge retrieval and end-to-end delivery governance workflow,
+					from user request to release sync.
+				</p>
+			<div class="summary-tags">
+				<span> FastAPI </span>
+				<span> RAG &AMP;LLM </span>
+				<span>Architecture Design</span>
+		</buttom>
+
 	</div>
 
 	<aside class="project-detail-panel" id="projectDetailPanel" aria-live="polite">
@@ -1263,22 +783,10 @@
 				<img id="detailImage" src="assets/css/images/projects/project01-flow.jpg" alt="Project 01 Azul Java provision automation workflow">
 			</a>
 			<figcaption id="detailCaption">
-				Self-designed workflow for request-driven Azul Java provisioning, covering user input,
-				platform validation, automation execution, target server installation, and result feedback.
 			</figcaption>
 		</figure>
 
-		<p class="detail-panel-desc" id="detailDescription">
-			This project automates Azul Java provisioning across target servers through a controlled
-			request and execution workflow. The process starts with a user request containing the target
-			server, environment, Java version, and installation type. The platform then validates required
-			fields, checks server and environment eligibility, resolves the package source and runtime
-			inventory, and triggers the provisioning automation through Jenkins / AAP. On the target server,
-			the workflow installs Azul Java, configures environment settings such as JAVA_HOME, profile,
-			alternatives, or symlinks, and verifies the installation by checking the expected Java version.
-			The final result is returned with success or failure output, making Java provisioning more
-			standardized, auditable, and consistent across environments.
-		</p>
+		<p class="detail-panel-desc" id="detailDescription"></p>
 
 		<div class="detail-panel-hint">
 			Click the image to open the full-size workflow.
@@ -1328,7 +836,7 @@
 			threshold: 0.12
 		});
 
-		faders.forEach((element) => observer.observe(element));
+		faders.forEach((element) => observer.observe(element));		
 		const projectData = {
 	project01: {
 		kicker: 'Project 01',
@@ -1393,6 +901,16 @@
 		manual lease checking, prevents unnecessary API calls from invalid inputs, standardizes DEV and UAT
 		renewal behavior, improves failure visibility, and helps avoid testing interruption caused by
 		expired non-production servers.`
+	},
+	projectø5: {
+		kicker: 'Project 05",
+		title: 'AI-Enabled Demand Intake & RAG Chatbot', 
+		image: 'assets/css/images/projects/project05-flow.svg',
+		alt: 'Project 05 AI-Enabled Demand Intake and RAG Chatbot workflow', 
+		caption: 'Self-designed workflow for conversational knowledge retrieval, demand intake validation, Delivery Manager governance review, release synchronization, and result feedback.', 
+		tags: ['End-to-End Delivery', 'Python (FastAPI)', 'Java (Spring Boot)
+, 'RAG Architecture', 'LLM Integration', 'Release Governance'], 
+		description: 'This project automates technical knowledge lookup and end-to-end engineering demand intake through a controlled conversational and governance workflow. The process starts with a user submitting a technical question or a new demand request via the Web Chat UI. The platform classifies the intent, checks required scope and dependency fields, and prompts follow-up clarification if inputs are incomplete. Once validated, the workflow queries over 1,100 synced Confluence pages and historical incident records to attach source citations, synthesizes a grounded answer or structured demand draft via FastAPI and the LLM engine, and routes the draft to the Delivery Manager review gate. Upon approval, the system automatically creates the delivery ticket, aligns release management artefacts, refreshes portfolio KPI dashboards, and returns the final confirmed result to the user.
 	}
 };
 
@@ -1441,7 +959,7 @@ projectButtons.forEach((button) => {
 	});
 });
 
-renderProject('project01');
+renderProject('project05');
 	</script>
 
 </body>
